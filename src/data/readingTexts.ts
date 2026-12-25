@@ -75,5 +75,5 @@ export const HSK_LEVEL_META: Record<1 | 2 | 3 | 4 | 5, HskLevelMeta> = {
   },
 };
 
-export const HSK_PDF_URL = '/assets/aistudio/Buku_Review_HSK3.0_Level1-4_43b327ad.pdf';
-export const HSK5_PDF_URL = '/assets/aistudio/Buku_Review_HSK5_HSK3.0_7a5cffa1.pdf';
+export const HSK_PDF_URL = `${import.meta.env.BASE_URL}assets/aistudio/Buku_Review_HSK3.0_Level1-4_43b327ad.pdf`;
+export const HSK5_PDF_URL = `${import.meta.env.BASE_URL}assets/aistudio/Buku_Review_HSK5_HSK3.0_7a5cffa1.pdf`;

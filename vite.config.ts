@@ -6,7 +6,11 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
+  const rawBase = process.env.VITE_BASE_PATH || '/';
+  const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+
   return {
+    base,
     plugins: [
       react(),
       tailwindcss(),
@@ -14,16 +18,16 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['icon.svg', 'apple-touch-icon.png'],
         manifest: {
-          id: '/',
+          id: base,
           name: 'Jalur Hanzi',
           short_name: 'Jalur Hanzi',
-          description: 'Aplikasi pengantar belajar tulisan dasar Mandarin berbasis struktur, kalender 60 hari, dan latihan bacaan HSK 1–4.',
+          description: 'Aplikasi pengantar belajar tulisan dasar Mandarin berbasis struktur, kalender 60 hari, dan latihan bacaan HSK 1–5.',
           theme_color: '#0D9488',
           background_color: '#F3F7FA',
           display: 'standalone',
           orientation: 'portrait',
-          scope: '/',
-          start_url: '/',
+          scope: base,
+          start_url: base,
           icons: [
             {
               src: 'pwa-192x192.png',
