@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="jh-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#jh-grad)" />
+  <!-- Crisp geometric vector strokes for character 字 (zì) -->
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="34">
+    <!-- Top dot of 宀 -->
+    <path d="M256 96 L264 134" />
+    <!-- Roof 宀 -->
+    <path d="M134 218 L134 156 L378 156 L378 214" />
+    <!-- Upper bar & hook of 子 -->
+    <path d="M180 236 L332 236 L262 294" />
+    <!-- Vertical hook stroke of 子 -->
+    <path d="M262 294 L262 396 C262 414 250 422 230 418 L208 412" />
+    <!-- Horizontal crossbar of 子 -->
+    <path d="M136 330 L376 330" />
+  </g>
+</svg>

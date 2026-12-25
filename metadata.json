@@ -1,0 +1,6 @@
+{
+  "name": "Jalur Hanzi",
+  "description": "Aplikasi pengantar belajar tulisan dasar Hanzi berbasis struktur (radikal, tata letak, keluarga bunyi, kalender 60 hari lengkap dengan pinyin dan arti, serta latihan bacaan HSK 1–4).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

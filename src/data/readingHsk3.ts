@@ -1,0 +1,621 @@
+import { ReadingText } from '../types/curriculum';
+
+export const READING_HSK_3: ReadingText[] = [
+  {
+    id: '3.1',
+    level: 3,
+    title: 'Pergi ke Beijing',
+    sentences: [
+      {
+        hanzi: '上个星期，我和哥哥一起去北京旅游。',
+        pinyin: 'Shàng ge xīngqī, wǒ hé gēge yìqǐ qù Běijīng lǚyóu.',
+        indo: 'Minggu lalu, aku dan kakak laki-lakiku pergi berwisata ke Beijing bersama-sama.',
+      },
+      {
+        hanzi: '我们坐飞机去，飞机票不便宜，但是我们非常高兴。',
+        pinyin: 'Wǒmen zuò fēijī qù, fēijīpiào bù piányi, dànshì wǒmen fēicháng gāoxìng.',
+        indo: 'Kami naik pesawat; tiket pesawat tidak murah, tetapi kami sangat senang.',
+      },
+      {
+        hanzi: '我们住的宾馆离火车站很近，走路只要十分钟。',
+        pinyin: 'Wǒmen zhù de bīnguǎn lí huǒchēzhàn hěn jìn, zǒulù zhǐ yào shí fēnzhōng.',
+        indo: 'Hotel tempat kami menginap sangat dekat dengan stasiun kereta; jalan kaki hanya sepuluh menit.',
+      },
+      {
+        hanzi: '我们每天都去不同的地方，拍了很多照片。',
+        pinyin: 'Wǒmen měitiān dōu qù bù tóng de dìfang, pāi le hěn duō zhàopiàn.',
+        indo: 'Setiap hari kami pergi ke tempat yang berbeda dan mengambil banyak foto.',
+      },
+      {
+        hanzi: '北京的菜很好吃，我最喜欢羊肉。',
+        pinyin: 'Běijīng de cài hěn hǎochī, wǒ zuì xǐhuan yángròu.',
+        indo: 'Makanan di Beijing sangat enak, aku paling suka daging kambing.',
+      },
+      {
+        hanzi: '我想下次再去。',
+        pinyin: 'Wǒ xiǎng xià cì zài qù.',
+        indo: 'Aku ingin pergi lagi lain kali.',
+      },
+    ],
+    keyWords: [
+      { word: '旅游', pinyin: 'lǚyóu', meaning: 'berwisata' },
+      { word: '一起', pinyin: 'yìqǐ', meaning: 'bersama-sama' },
+      { word: '飞机', pinyin: 'fēijī', meaning: 'pesawat' },
+      { word: '便宜', pinyin: 'piányi', meaning: 'murah' },
+      { word: '非常', pinyin: 'fēicháng', meaning: 'sangat' },
+      { word: '离', pinyin: 'lí', meaning: 'dari, berjarak dari' },
+      { word: '近', pinyin: 'jìn', meaning: 'dekat' },
+      { word: '走路', pinyin: 'zǒulù', meaning: 'berjalan kaki' },
+      { word: '照片', pinyin: 'zhàopiàn', meaning: 'foto' },
+    ],
+    comprehension: [
+      { questionHanzi: '他和谁去北京？', questionIndo: 'Dia ke Beijing dengan siapa?' },
+      { questionHanzi: '宾馆离火车站远不远？', questionIndo: 'Apakah hotel jauh dari stasiun?' },
+      { questionHanzi: '他最喜欢吃什么？', questionIndo: 'Apa makanan favoritnya?' },
+    ],
+    speakingPrompt: 'Ceritakan perjalanan terakhirmu: pergi dengan siapa, naik apa, dan apa yang paling kamu sukai.',
+  },
+  {
+    id: '3.2',
+    level: 3,
+    title: 'Di Kantor',
+    sentences: [
+      {
+        hanzi: '我已经在这家公司工作两年了。',
+        pinyin: 'Wǒ yǐjīng zài zhè jiā gōngsī gōngzuò liǎng nián le.',
+        indo: 'Aku sudah dua tahun bekerja di perusahaan ini.',
+      },
+      {
+        hanzi: '每天我骑自行车去上班，因为路不远。',
+        pinyin: 'Měitiān wǒ qí zìxíngchē qù shàngbān, yīnwèi lù bù yuǎn.',
+        indo: 'Setiap hari aku naik sepeda ke kantor karena jalannya tidak jauh.',
+      },
+      {
+        hanzi: '我们的经理很好，他常常帮助新同事。',
+        pinyin: 'Wǒmen de jīnglǐ hěn hǎo, tā chángcháng bāngzhù xīn tóngshì.',
+        indo: 'Manajer kami sangat baik, dia sering membantu rekan kerja baru.',
+      },
+      {
+        hanzi: '虽然工作很忙，但是我觉得很有意思。',
+        pinyin: 'Suīrán gōngzuò hěn máng, dànshì wǒ juéde hěn yǒu yìsi.',
+        indo: 'Meskipun pekerjaan sangat sibuk, aku merasa pekerjaannya menarik.',
+      },
+      {
+        hanzi: '星期六和星期天我不上班，可以休息。',
+        pinyin: 'Xīngqīliù hé xīngqītiān wǒ bù shàngbān, kěyǐ xiūxi.',
+        indo: 'Hari Sabtu dan Minggu aku tidak masuk kerja, bisa istirahat.',
+      },
+      {
+        hanzi: '我希望明年工作不太忙。',
+        pinyin: 'Wǒ xīwàng míngnián gōngzuò bú tài máng.',
+        indo: 'Aku berharap tahun depan pekerjaan tidak terlalu sibuk.',
+      },
+    ],
+    keyWords: [
+      { word: '已经', pinyin: 'yǐjīng', meaning: 'sudah' },
+      { word: '骑', pinyin: 'qí', meaning: 'menaiki (sepeda, motor)' },
+      { word: '自行车', pinyin: 'zìxíngchē', meaning: 'sepeda' },
+      { word: '远', pinyin: 'yuǎn', meaning: 'jauh' },
+      { word: '经理', pinyin: 'jīnglǐ', meaning: 'manajer' },
+      { word: '帮助', pinyin: 'bāngzhù', meaning: 'membantu' },
+      { word: '同事', pinyin: 'tóngshì', meaning: 'rekan kerja' },
+      { word: '有意思', pinyin: 'yǒu yìsi', meaning: 'menarik' },
+      { word: '希望', pinyin: 'xīwàng', meaning: 'berharap' },
+    ],
+    comprehension: [
+      { questionHanzi: '他怎么去上班？', questionIndo: 'Bagaimana dia berangkat kerja?' },
+      { questionHanzi: '他觉得工作怎么样？', questionIndo: 'Bagaimana pendapatnya tentang pekerjaannya?' },
+      { questionHanzi: '他希望明年怎么样？', questionIndo: 'Apa harapannya tahun depan?' },
+    ],
+    speakingPrompt: 'Ceritakan pekerjaanmu: sudah berapa lama, naik apa ke tempat kerja, dan bagaimana rekan kerjamu.',
+  },
+  {
+    id: '3.3',
+    level: 3,
+    title: 'Pindah ke Kota Baru',
+    sentences: [
+      {
+        hanzi: '上个月，我搬到了一个新的城市。',
+        pinyin: 'Shàng ge yuè, wǒ bān dào le yí ge xīn de chéngshì.',
+        indo: 'Bulan lalu, aku pindah ke sebuah kota baru.',
+      },
+      {
+        hanzi: '刚开始，我一个人也不认识，所以有点儿担心。',
+        pinyin: 'Gāng kāishǐ, wǒ yí ge rén yě bú rènshi, suǒyǐ yǒudiǎnr dānxīn.',
+        indo: 'Pada awalnya aku tidak mengenal siapa pun, jadi agak khawatir.',
+      },
+      {
+        hanzi: '后来，我认识了邻居。',
+        pinyin: 'Hòulái, wǒ rènshi le línjū.',
+        indo: 'Kemudian, aku berkenalan dengan tetanggaku.',
+      },
+      {
+        hanzi: '她是一个很热情的人，经常请我去她家吃饭。',
+        pinyin: 'Tā shì yí ge hěn rèqíng de rén, jīngcháng qǐng wǒ qù tā jiā chī fàn.',
+        indo: 'Dia orang yang sangat ramah dan sering mengundangku makan di rumahnya.',
+      },
+      {
+        hanzi: '她还告诉我哪家超市比较便宜。',
+        pinyin: 'Tā hái gàosu wǒ nǎ jiā chāoshì bǐjiào piányi.',
+        indo: 'Dia juga memberitahuku supermarket mana yang relatif lebih murah.',
+      },
+      {
+        hanzi: '现在，我已经习惯了这里的生活，也不再担心了。',
+        pinyin: 'Xiànzài, wǒ yǐjīng xíguàn le zhèlǐ de shēnghuó, yě bú zài dānxīn le.',
+        indo: 'Sekarang aku sudah terbiasa dengan kehidupan di sini dan tidak khawatir lagi.',
+      },
+    ],
+    keyWords: [
+      { word: '搬', pinyin: 'bān', meaning: 'pindah' },
+      { word: '认识', pinyin: 'rènshi', meaning: 'mengenal' },
+      { word: '担心', pinyin: 'dānxīn', meaning: 'khawatir' },
+      { word: '邻居', pinyin: 'línjū', meaning: 'tetangga' },
+      { word: '热情', pinyin: 'rèqíng', meaning: 'ramah, hangat' },
+      { word: '经常', pinyin: 'jīngcháng', meaning: 'sering' },
+      { word: '比较', pinyin: 'bǐjiào', meaning: 'relatif, cukup' },
+      { word: '习惯', pinyin: 'xíguàn', meaning: 'terbiasa; kebiasaan' },
+      { word: '后来', pinyin: 'hòulái', meaning: 'kemudian' },
+    ],
+    comprehension: [
+      { questionHanzi: '刚开始他为什么担心？', questionIndo: 'Mengapa dia khawatir pada awalnya?' },
+      { questionHanzi: '邻居帮助了他什么？', questionIndo: 'Apa yang dibantu tetangga?' },
+      { questionHanzi: '现在他觉得怎么样？', questionIndo: 'Bagaimana perasaannya sekarang?' },
+    ],
+    speakingPrompt: 'Ceritakan pengalaman pertama kali berada di tempat baru (kota, kantor, atau kelas) dengan urutan 刚开始 → 后来 → 现在.',
+  },
+  {
+    id: '3.4',
+    level: 3,
+    title: 'Lomba Lari',
+    sentences: [
+      {
+        hanzi: '我的同事小张喜欢跑步。',
+        pinyin: 'Wǒ de tóngshì Xiǎo Zhāng xǐhuan pǎobù.',
+        indo: 'Rekan kerjaku, Xiao Zhang, suka berlari.',
+      },
+      {
+        hanzi: '他每天早上六点起床，跑五公里。',
+        pinyin: 'Tā měitiān zǎoshang liù diǎn qǐchuáng, pǎo wǔ gōnglǐ.',
+        indo: 'Setiap pagi dia bangun pukul enam dan berlari lima kilometer.',
+      },
+      {
+        hanzi: '上个月，他参加了城市的跑步比赛。',
+        pinyin: 'Shàng ge yuè, tā cānjiā le chéngshì de pǎobù bǐsài.',
+        indo: 'Bulan lalu, dia mengikuti lomba lari kota.',
+      },
+      {
+        hanzi: '比赛那天，天气突然变冷了，还下了雨。',
+        pinyin: 'Bǐsài nà tiān, tiānqì tūrán biàn lěng le, hái xià le yǔ.',
+        indo: 'Pada hari lomba, cuaca tiba-tiba menjadi dingin dan hujan pun turun.',
+      },
+      {
+        hanzi: '但是他没有放弃，终于跑到了最后。',
+        pinyin: 'Dànshì tā méiyǒu fàngqì, zhōngyú pǎo dào le zuìhòu.',
+        indo: 'Tetapi dia tidak menyerah dan akhirnya berlari sampai akhir.',
+      },
+      {
+        hanzi: '虽然他没有得第一名，但是他说：“只要努力，就有机会。”',
+        pinyin: 'Suīrán tā méiyǒu dé dì-yī míng, dànshì tā shuō: “Zhǐyào nǔlì, jiù yǒu jīhuì.”',
+        indo: 'Meskipun dia tidak meraih juara pertama, dia berkata, “Asalkan berusaha keras, pasti ada kesempatan.”',
+      },
+    ],
+    keyWords: [
+      { word: '跑步', pinyin: 'pǎobù', meaning: 'berlari' },
+      { word: '参加', pinyin: 'cānjiā', meaning: 'mengikuti, ikut serta' },
+      { word: '比赛', pinyin: 'bǐsài', meaning: 'pertandingan, lomba' },
+      { word: '突然', pinyin: 'tūrán', meaning: 'tiba-tiba' },
+      { word: '放弃', pinyin: 'fàngqì', meaning: 'menyerah, melepaskan' },
+      { word: '终于', pinyin: 'zhōngyú', meaning: 'akhirnya' },
+      { word: '努力', pinyin: 'nǔlì', meaning: 'berusaha keras' },
+      { word: '机会', pinyin: 'jīhuì', meaning: 'kesempatan' },
+    ],
+    comprehension: [
+      { questionHanzi: '比赛那天天气怎么样？', questionIndo: 'Bagaimana cuaca pada hari lomba?' },
+      { questionHanzi: '小张得了第一名吗？', questionIndo: 'Apakah Xiao Zhang juara pertama?' },
+      { questionHanzi: '他说了什么？', questionIndo: 'Apa yang dia katakan?' },
+    ],
+    speakingPrompt: 'Ceritakan satu hal sulit yang akhirnya kamu selesaikan, memakai 突然, 没有放弃, 终于.',
+  },
+  {
+    id: '3.5',
+    level: 3,
+    title: 'Membeli Ponsel Baru',
+    sentences: [
+      {
+        hanzi: '我的手机坏了，需要买一个新的。',
+        pinyin: 'Wǒ de shǒujī huài le, xūyào mǎi yí ge xīn de.',
+        indo: 'Ponselku rusak, aku perlu membeli yang baru.',
+      },
+      {
+        hanzi: '朋友建议我先在网上看看价格。',
+        pinyin: 'Péngyou jiànyì wǒ xiān zài wǎngshàng kànkan jiàgé.',
+        indo: 'Temanku menyarankan agar aku melihat harganya dulu secara online.',
+      },
+      {
+        hanzi: '网上的比商店里便宜，可是我担心手机有问题。',
+        pinyin: 'Wǎngshàng de bǐ shāngdiàn lǐ piányi, kěshì wǒ dānxīn shǒujī yǒu wèntí.',
+        indo: 'Yang online lebih murah daripada di toko, tetapi aku khawatir ponselnya bermasalah.',
+      },
+      {
+        hanzi: '最后我决定去商店买，因为在那里可以先试一试。',
+        pinyin: 'Zuìhòu wǒ juédìng qù shāngdiàn mǎi, yīnwèi zài nàlǐ kěyǐ xiān shì yi shì.',
+        indo: 'Akhirnya aku memutuskan membeli di toko, karena di sana bisa dicoba dulu.',
+      },
+      {
+        hanzi: '虽然贵一点儿，但是我觉得很放心。',
+        pinyin: 'Suīrán guì yìdiǎnr, dànshì wǒ juéde hěn fàngxīn.',
+        indo: 'Meskipun agak lebih mahal, aku merasa tenang.',
+      },
+    ],
+    keyWords: [
+      { word: '坏', pinyin: 'huài', meaning: 'rusak; buruk' },
+      { word: '需要', pinyin: 'xūyào', meaning: 'memerlukan' },
+      { word: '建议', pinyin: 'jiànyì', meaning: 'menyarankan; saran' },
+      { word: '网上', pinyin: 'wǎngshàng', meaning: 'di internet, online' },
+      { word: '价格', pinyin: 'jiàgé', meaning: 'harga' },
+      { word: '决定', pinyin: 'juédìng', meaning: 'memutuskan' },
+      { word: '试', pinyin: 'shì', meaning: 'mencoba' },
+      { word: '放心', pinyin: 'fàngxīn', meaning: 'tenang, tidak khawatir' },
+    ],
+    comprehension: [
+      { questionHanzi: '网上的手机为什么让他担心？', questionIndo: 'Mengapa ponsel online membuatnya khawatir?' },
+      { questionHanzi: '他最后在哪儿买？', questionIndo: 'Akhirnya dia membeli di mana?' },
+    ],
+    speakingPrompt: 'Ceritakan barang terakhir yang kamu beli: kenapa perlu, di mana membelinya, dan kenapa kamu memilih tempat itu.',
+  },
+  {
+    id: '3.6',
+    level: 3,
+    title: 'Belajar Bahasa Mandarin',
+    sentences: [
+      {
+        hanzi: '刚开始学汉语的时候，我觉得声调和汉字都特别难。',
+        pinyin: 'Gāng kāishǐ xué Hànyǔ de shíhou, wǒ juéde shēngdiào hé Hànzì dōu tèbié nán.',
+        indo: 'Saat baru mulai belajar bahasa Mandarin, aku merasa nada dan hanzi sangat sulit.',
+      },
+      {
+        hanzi: '有时候我背了很多词，可是第二天就忘记了。',
+        pinyin: 'Yǒu shíhou wǒ bèi le hěn duō cí, kěshì dì-èr tiān jiù wàngjì le.',
+        indo: 'Kadang aku menghafal banyak kata, tetapi keesokan harinya sudah lupa.',
+      },
+      {
+        hanzi: '后来老师告诉我，不要只背单词，最好在句子和故事里记。',
+        pinyin: 'Hòulái lǎoshī gàosu wǒ, búyào zhǐ bèi dāncí, zuìhǎo zài jùzi hé gùshi lǐ jì.',
+        indo: 'Kemudian guru memberitahuku, jangan hanya menghafal kata; sebaiknya ingat dalam kalimat dan cerita.',
+      },
+      {
+        hanzi: '另外，还要经常开口说，因为只有多练习，才能真正掌握。',
+        pinyin: 'Lìngwài, hái yào jīngcháng kāikǒu shuō, yīnwèi zhǐyǒu duō liànxí, cái néng zhēnzhèng zhǎngwò.',
+        indo: 'Selain itu, harus sering berbicara, karena hanya dengan banyak berlatih baru bisa benar-benar menguasainya.',
+      },
+      {
+        hanzi: '现在我才明白，学语言就像爬山，只要不放弃，一定能到山顶。',
+        pinyin: 'Xiànzài wǒ cái míngbai, xué yǔyán jiù xiàng páshān, zhǐyào bù fàngqì, yídìng néng dào shāndǐng.',
+        indo: 'Sekarang aku baru mengerti, belajar bahasa itu seperti mendaki gunung; asalkan tidak menyerah, pasti bisa sampai ke puncak.',
+      },
+    ],
+    keyWords: [
+      { word: '声调', pinyin: 'shēngdiào', meaning: 'nada' },
+      { word: '背', pinyin: 'bèi', meaning: 'menghafal' },
+      { word: '单词', pinyin: 'dāncí', meaning: 'kosakata, kata' },
+      { word: '忘记', pinyin: 'wàngjì', meaning: 'lupa' },
+      { word: '句子', pinyin: 'jùzi', meaning: 'kalimat' },
+      { word: '开口', pinyin: 'kāikǒu', meaning: 'membuka mulut, berbicara' },
+      { word: '练习', pinyin: 'liànxí', meaning: 'berlatih' },
+      { word: '掌握', pinyin: 'zhǎngwò', meaning: 'menguasai' },
+      { word: '语言', pinyin: 'yǔyán', meaning: 'bahasa' },
+      { word: '山顶', pinyin: 'shāndǐng', meaning: 'puncak gunung' },
+    ],
+    comprehension: [
+      { questionHanzi: '他刚开始觉得什么很难？', questionIndo: 'Apa yang dulu terasa sulit?' },
+      { questionHanzi: '老师给了什么建议？', questionIndo: 'Apa saran gurunya?' },
+      { questionHanzi: '学语言像什么？', questionIndo: 'Belajar bahasa diumpamakan seperti apa?' },
+    ],
+    speakingPrompt: 'Ceritakan cara belajar bahasa yang paling cocok untukmu dalam 1 menit, memakai 只有……才……, 只要……就……, 最好.',
+  },
+  {
+    id: '3.7',
+    level: 3,
+    title: 'Di Bandara',
+    sentences: [
+      {
+        hanzi: '去年冬天的一个星期五，我下班以后，和妻子、孩子一起去机场。',
+        pinyin: 'Qùnián dōngtiān de yí ge xīngqīwǔ, wǒ xiàbān yǐhòu, hé qīzi, háizi yìqǐ qù jīchǎng.',
+        indo: 'Pada suatu Jumat musim dingin tahun lalu, sepulang kerja aku pergi ke bandara bersama istri dan anakku.',
+      },
+      {
+        hanzi: '那天天气阴，下午晴了，晚上可能会下雪。',
+        pinyin: 'Nà tiān tiānqì yīn, xiàwǔ qíng le, wǎnshang kěnéng huì xià xuě.',
+        indo: 'Hari itu mendung, sorenya cerah, dan malamnya mungkin akan turun salju.',
+      },
+      {
+        hanzi: '机场里有很多人，一个女人抱着孩子，她的丈夫在后面拿行李。',
+        pinyin: 'Jīchǎng lǐ yǒu hěn duō rén, yí ge nǚrén bàozhe háizi, tā de zhàngfu zài hòumiàn ná xíngli.',
+        indo: 'Di bandara banyak orang; seorang perempuan menggendong anaknya, suaminya di belakang membawa bagasi.',
+      },
+      {
+        hanzi: '我们买了三张票，一张票一千二百元。',
+        pinyin: 'Wǒmen mǎi le sān zhāng piào, yì zhāng piào yìqiān èrbǎi yuán.',
+        indo: 'Kami membeli tiga tiket; satu tiket seribu dua ratus yuan.',
+      },
+      {
+        hanzi: '机场里有一家小店卖报纸和咖啡，服务员笑着问我们：“您要什么？”',
+        pinyin: 'Jīchǎng lǐ yǒu yì jiā xiǎo diàn mài bàozhǐ hé kāfēi, fúwùyuán xiàozhe wèn wǒmen: “Nín yào shénme?”',
+        indo: 'Di bandara ada kedai kecil yang menjual koran dan kopi; pelayan bertanya sambil tersenyum, “Anda mau apa?”',
+      },
+      {
+        hanzi: '我们找了很久才找到座位。',
+        pinyin: 'Wǒmen zhǎo le hěn jiǔ cái zhǎodào zuòwèi.',
+        indo: 'Kami mencari cukup lama sebelum akhirnya menemukan tempat duduk.',
+      },
+      {
+        hanzi: '孩子的眼睛很大，他看着飞机说：“它飞得真快！”',
+        pinyin: 'Háizi de yǎnjing hěn dà, tā kànzhe fēijī shuō: “Tā fēi de zhēn kuài!”',
+        indo: 'Mata anakku besar; dia memandangi pesawat dan berkata, “Dia terbang cepat sekali!”',
+      },
+      {
+        hanzi: '到了以后，我们坐船过河，向山上走去。',
+        pinyin: 'Dào le yǐhòu, wǒmen zuò chuán guò hé, xiàng shān shang zǒu qù.',
+        indo: 'Setelah tiba, kami naik perahu menyeberangi sungai lalu berjalan ke arah gunung.',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+  {
+    id: '3.8',
+    level: 3,
+    title: 'Akhir Pekan di Kota',
+    sentences: [
+      {
+        hanzi: '周末我拿着地图，想去银行换钱。',
+        pinyin: 'Zhōumò wǒ názhe dìtú, xiǎng qù yínháng huàn qián.',
+        indo: 'Akhir pekan aku membawa peta dan ingin pergi ke bank untuk menukar uang.',
+      },
+      {
+        hanzi: '银行在公园和图书馆的中间，从我家一直往南走就到了。',
+        pinyin: 'Yínháng zài gōngyuán hé túshūguǎn de zhōngjiān, cóng wǒ jiā yìzhí wǎng nán zǒu jiù dào le.',
+        indo: 'Bank ada di antara taman dan perpustakaan; dari rumahku jalan terus ke arah selatan lalu sampai.',
+      },
+      {
+        hanzi: '附近有一家超市，买东西很方便。',
+        pinyin: 'Fùjìn yǒu yì jiā chāoshì, mǎi dōngxi hěn fāngbiàn.',
+        indo: 'Di dekat sana ada supermarket; berbelanja sangat praktis.',
+      },
+      {
+        hanzi: '我跟妈妈买了面包、香蕉、果汁，还有爸爸喝的啤酒，一共花了两百元。',
+        pinyin: 'Wǒ gēn māma mǎi le miànbāo, xiāngjiāo, guǒzhī, hái yǒu bàba hē de píjiǔ, yígòng huā le liǎng bǎi yuán.',
+        indo: 'Aku dan ibu membeli roti, pisang, jus, dan bir untuk ayah; totalnya dua ratus yuan.',
+      },
+      {
+        hanzi: '超市门口有一辆新车，听说要十万元。',
+        pinyin: 'Chāoshì ménkǒu yǒu yí liàng xīn chē, tīngshuō yào shí wàn yuán.',
+        indo: 'Di depan supermarket ada sebuah mobil baru; katanya harganya seratus ribu yuan.',
+      },
+      {
+        hanzi: '中午我们在饭馆吃饭，我看了菜单，要了一碗面条。',
+        pinyin: 'Zhōngwǔ wǒmen zài fànguǎn chī fàn, wǒ kàn le càidān, yào le yì wǎn miàntiáo.',
+        indo: 'Siang hari kami makan di restoran; aku melihat menu dan memesan semangkuk mi.',
+      },
+      {
+        hanzi: '服务员拿来盘子和筷子，我在果汁里放了一点儿糖，真甜。',
+        pinyin: 'Fúwùyuán nálái pánzi hé kuàizi, wǒ zài guǒzhī lǐ fàng le yìdiǎnr táng, zhēn tián.',
+        indo: 'Pelayan membawa piring dan sumpit; aku menaruh sedikit gula di jus, manis sekali.',
+      },
+      {
+        hanzi: '回家以后，我走进厨房，一边听音乐，一边做晚饭。',
+        pinyin: 'Huí jiā yǐhòu, wǒ zǒujìn chúfáng, yìbiān tīng yīnyuè, yìbiān zuò wǎnfàn.',
+        indo: 'Sepulang ke rumah aku masuk dapur dan memasak makan malam sambil mendengarkan musik.',
+      },
+      {
+        hanzi: '我对妈妈说：“啊，今天真累，但是很开心！”',
+        pinyin: 'Wǒ duì māma shuō: “Ā, jīntiān zhēn lèi, dànshì hěn kāixīn!”',
+        indo: 'Aku berkata pada ibu, “Ah, hari ini capek sekali, tapi senang!”',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+  {
+    id: '3.9',
+    level: 3,
+    title: 'Belajar dengan Tekun',
+    sentences: [
+      {
+        hanzi: '我上三年级的时候，数学成绩不太好。',
+        pinyin: 'Wǒ shàng sān niánjí de shíhou, shùxué chéngjì bú tài hǎo.',
+        indo: 'Waktu aku kelas tiga, nilai matematikaku kurang bagus.',
+      },
+      {
+        hanzi: '老师说我不是不聪明，只是不够认真。',
+        pinyin: 'Lǎoshī shuō wǒ bú shì bù cōngming, zhǐshì bú gòu rènzhēn.',
+        indo: 'Guru bilang aku bukannya tidak pintar, hanya kurang tekun.',
+      },
+      {
+        hanzi: '她要求我每天复习，完成作业，上课的时候要注意听黑板上的内容。',
+        pinyin: 'Tā yāoqiú wǒ měitiān fùxí, wánchéng zuòyè, shàngkè de shíhou yào zhùyì tīng hēibǎn shang de nèiróng.',
+        indo: 'Dia meminta aku mengulang pelajaran tiap hari, menyelesaikan PR, dan saat pelajaran memperhatikan isi tulisan di papan tulis.',
+      },
+      {
+        hanzi: '遇到不懂的词语，就查字典，用铅笔记下来。',
+        pinyin: 'Yùdào bù dǒng de cíyǔ, jiù chá zìdiǎn, yòng qiānbǐ jì xiàlái.',
+        indo: 'Kalau menemui kata yang tidak dimengerti, cari di kamus dan catat dengan pensil.',
+      },
+      {
+        hanzi: '校长常常跟我们见面，他说学习的办法有很多，最重要的是努力。',
+        pinyin: 'Xiàozhǎng chángcháng gēn wǒmen jiànmiàn, tā shuō xuéxí de bànfǎ yǒu hěn duō, zuì zhòngyào de shì nǔlì.',
+        indo: 'Kepala sekolah sering bertemu kami; katanya cara belajar ada banyak, yang terpenting adalah usaha keras.',
+      },
+      {
+        hanzi: '有一天我迟到了，好朋友帮忙跟老师说明了情况。',
+        pinyin: 'Yǒu yì tiān wǒ chídào le, hǎo péngyou bāngmáng gēn lǎoshī shuōmíng le qíngkuàng.',
+        indo: 'Suatu hari aku terlambat; teman baikku membantu menjelaskan keadaannya pada guru.',
+      },
+      {
+        hanzi: '一年以后，我的成绩提高了，水平也更高了。',
+        pinyin: 'Yì nián yǐhòu, wǒ de chéngjì tígāo le, shuǐpíng yě gèng gāo le.',
+        indo: 'Setahun kemudian nilaiku naik dan kemampuanku juga makin tinggi.',
+      },
+      {
+        hanzi: '现在我可以用普通话和别人聊天，还会写信给朋友。',
+        pinyin: 'Xiànzài wǒ kěyǐ yòng pǔtōnghuà hé biérén liáotiān, hái huì xiě xìn gěi péngyou.',
+        indo: 'Sekarang aku bisa mengobrol dengan orang lain memakai bahasa Mandarin dan juga menulis surat untuk teman.',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+  {
+    id: '3.10',
+    level: 3,
+    title: 'Sakit dan Pergi ke Dokter',
+    sentences: [
+      {
+        hanzi: '上周我感冒了，还发烧，觉得很不舒服。',
+        pinyin: 'Shàng zhōu wǒ gǎnmào le, hái fāshāo, juéde hěn bù shūfu.',
+        indo: 'Minggu lalu aku terkena flu dan demam, rasanya tidak enak badan.',
+      },
+      {
+        hanzi: '我的鼻子不舒服，耳朵疼，腿和脚也没有力气。',
+        pinyin: 'Wǒ de bízi bù shūfu, ěrduo téng, tuǐ hé jiǎo yě méiyǒu lìqì.',
+        indo: 'Hidungku tidak nyaman, telingaku sakit, kaki dan tungkaiku pun tak bertenaga.',
+      },
+      {
+        hanzi: '医生检查了我的身体，说我需要多休息，不要着急。',
+        pinyin: 'Yīshēng jiǎnchá le wǒ de shēntǐ, shuō wǒ xūyào duō xiūxi, búyào zháojí.',
+        indo: 'Dokter memeriksa tubuhku dan bilang aku perlu banyak istirahat dan jangan cemas.',
+      },
+      {
+        hanzi: '他让我多喝水，因为我很渴；也不要吃太甜的东西。',
+        pinyin: 'Tā ràng wǒ duō hē shuǐ, yīnwèi wǒ hěn kě; yě búyào chī tài tián de dōngxi.',
+        indo: 'Dia menyuruhku banyak minum karena aku sangat haus, dan jangan makan yang terlalu manis.',
+      },
+      {
+        hanzi: '他是一位年轻的医生，很瘦，个子很矮，戴着眼镜，头发很短。',
+        pinyin: 'Tā shì yí wèi niánqīng de yīshēng, hěn shòu, gèzi hěn ǎi, dàizhe yǎnjìng, tóufa hěn duǎn.',
+        indo: 'Dia dokter muda, kurus, bertubuh pendek, berkacamata, dan rambutnya pendek.',
+      },
+      {
+        hanzi: '他说健康最重要，一定要注意身体。',
+        pinyin: 'Tā shuō jiànkāng zuì zhòngyào, yídìng yào zhùyì shēntǐ.',
+        indo: 'Dia bilang kesehatan paling penting, harus menjaga tubuh.',
+      },
+      {
+        hanzi: '回家以后，我先洗澡、刷牙，然后马上睡觉了。',
+        pinyin: 'Huí jiā yǐhòu, wǒ xiān xǐzǎo, shuāyá, ránhòu mǎshàng shuìjiào le.',
+        indo: 'Sepulang ke rumah aku mandi dan menyikat gigi dulu, lalu langsung tidur.',
+      },
+      {
+        hanzi: '妈妈一直照顾我，做了很多好吃的，我吃得很饱，脸色也好多了。',
+        pinyin: 'Māma yìzhí zhàogù wǒ, zuò le hěn duō hǎochī de, wǒ chī de hěn bǎo, liǎnsè yě hǎo duō le.',
+        indo: 'Ibu terus merawatku dan memasak banyak makanan enak; aku makan sampai kenyang dan wajahku jauh lebih segar.',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+  {
+    id: '3.11',
+    level: 3,
+    title: 'Belanja Pakaian',
+    sentences: [
+      {
+        hanzi: '昨天我和姐姐去商店买衣服，因为我们的旧衣服都不能穿了。',
+        pinyin: 'Zuótiān wǒ hé jiějie qù shāngdiàn mǎi yīfu, yīnwèi wǒmen de jiù yīfu dōu bù néng chuān le.',
+        indo: 'Kemarin aku dan kakak ke toko membeli baju karena baju lama kami sudah tidak bisa dipakai.',
+      },
+      {
+        hanzi: '姐姐想买一条蓝色的裙子，我想买一件黄衬衫和一条黑裤子。',
+        pinyin: 'Jiějie xiǎng mǎi yì tiáo lánsè de qúnzi, wǒ xiǎng mǎi yí jiàn huáng chènshān hé yì tiáo hēi kùzi.',
+        indo: 'Kakak ingin membeli rok biru; aku ingin membeli kemeja kuning dan celana hitam.',
+      },
+      {
+        hanzi: '店里的衣服真多，有红的、绿的，还有花的。',
+        pinyin: 'Diàn lǐ de yīfu zhēn duō, yǒu hóng de, lǜ de, hái yǒu huā de.',
+        indo: 'Baju di toko banyak sekali; ada yang merah, hijau, dan bermotif bunga.',
+      },
+      {
+        hanzi: '我又买了一双新鞋和一顶帽子。',
+        pinyin: 'Wǒ yòu mǎi le yì shuāng xīn xié hé yì dǐng màozi.',
+        indo: 'Aku juga membeli sepasang sepatu baru dan sebuah topi.',
+      },
+      {
+        hanzi: '我很满意，可是姐姐说裙子有点儿短，想换一条更长的。',
+        pinyin: 'Wǒ hěn mǎnyì, kěshì jiějie shuō qúnzi yǒudiǎnr duǎn, xiǎng huàn yì tiáo gèng cháng de.',
+        indo: 'Aku puas, tetapi kata kakak roknya agak pendek dan ingin menukar dengan yang lebih panjang.',
+      },
+      {
+        hanzi: '出门的时候，天上没有太阳，云很多，还刮着风，我带了一把伞。',
+        pinyin: 'Chūmén de shíhou, tiān shang méiyǒu tàiyáng, yún hěn duō, hái guāzhe fēng, wǒ dài le yì bǎ sǎn.',
+        indo: 'Saat keluar, tidak ada matahari, awan banyak dan angin bertiup; aku membawa payung.',
+      },
+      {
+        hanzi: '我们把买的东西都放在一个大包里。',
+        pinyin: 'Wǒmen bǎ mǎi de dōngxi dōu fàng zài yí ge dà bāo lǐ.',
+        indo: 'Kami menaruh semua barang belanjaan di dalam satu tas besar.',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+  {
+    id: '3.12',
+    level: 3,
+    title: 'Tiongkok: Alam dan Budaya',
+    sentences: [
+      {
+        hanzi: '中国是一个很大的国家，有很长的历史和丰富的文化。',
+        pinyin: 'Zhōngguó shì yí ge hěn dà de guójiā, yǒu hěn cháng de lìshǐ hé fēngfù de wénhuà.',
+        indo: 'Tiongkok adalah negara yang sangat besar, dengan sejarah panjang dan budaya yang kaya.',
+      },
+      {
+        hanzi: '北方和南方的天气不一样，一年有春、夏、秋、冬四个季节，每个季节的变化都很大。',
+        pinyin: 'Běifāng hé nánfāng de tiānqì bù yíyàng, yì nián yǒu chūn, xià, qiū, dōng sì ge jìjié, měi ge jìjié de biànhuà dōu hěn dà.',
+        indo: 'Cuaca utara dan selatan berbeda; setahun ada empat musim (semi, panas, gugur, dingin) dan perubahan tiap musim besar.',
+      },
+      {
+        hanzi: '北方的冬天常常刮风，很冷。',
+        pinyin: 'Běifāng de dōngtiān chángcháng guāfēng, hěn lěng.',
+        indo: 'Musim dingin di utara sering berangin dan sangat dingin.',
+      },
+      {
+        hanzi: '南方的花园里，春天有很多花，树和草都是绿的。',
+        pinyin: 'Nánfāng de huāyuán lǐ, chūntiān yǒu hěn duō huā, shù hé cǎo dōu shì lǜ de.',
+        indo: 'Di taman wilayah selatan, musim semi banyak bunga, pohon dan rumput semuanya hijau.',
+      },
+      {
+        hanzi: '公园里有鸟，动物园里有熊猫，熊猫是中国最有名的动物。',
+        pinyin: 'Gōngyuán lǐ yǒu niǎo, dòngwùyuán lǐ yǒu xióngmāo, xióngmāo shì Zhōngguó zuì yǒumíng de dòngwù.',
+        indo: 'Di taman ada burung, di kebun binatang ada panda; panda adalah hewan paling terkenal di Tiongkok.',
+      },
+      {
+        hanzi: '过节日的时候，街道上有很多人，大家举行各种表演，节目非常精彩。',
+        pinyin: 'Guò jiérì de shíhou, jiēdào shang yǒu hěn duō rén, dàjiā jǔxíng gè zhǒng biǎoyǎn, jiémù fēicháng jīngcǎi.',
+        indo: 'Saat hari raya, jalanan ramai; orang-orang mengadakan berbagai pertunjukan yang sangat memukau.',
+      },
+      {
+        hanzi: '中秋节的晚上，月亮又大又圆，一家人一起看月亮。',
+        pinyin: 'Zhōngqiūjié de wǎnshang, yuèliang yòu dà yòu yuán, yì jiā rén yìqǐ kàn yuèliang.',
+        indo: 'Pada malam Festival Pertengahan Musim Gugur, bulan besar dan bulat; sekeluarga menikmati bulan bersama.',
+      },
+      {
+        hanzi: '长江是中国最长的河。',
+        pinyin: 'Chángjiāng shì Zhōngguó zuì cháng de hé.',
+        indo: 'Sungai Yangtze adalah sungai terpanjang di Tiongkok.',
+      },
+      {
+        hanzi: '世界上很多人都想了解中国，也想学习普通话。',
+        pinyin: 'Shìjiè shang hěn duō rén dōu xiǎng liǎojiě Zhōngguó, yě xiǎng xuéxí pǔtōnghuà.',
+        indo: 'Banyak orang di dunia ingin mengenal Tiongkok dan belajar bahasa Mandarin.',
+      },
+    ],
+    keyWords: [],
+    comprehension: [],
+    speakingPrompt: 'Tutup teks, ceritakan ulang isinya dengan kata-katamu sendiri (3–5 kalimat).',
+  },
+];
